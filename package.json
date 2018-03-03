@@ -1,11 +1,11 @@
 {
   "name": "websocket-stream",
-  "version": "5.1.1",
+  "version": "5.1.2",
   "license": "BSD-2-Clause",
   "description": "Use websockets with the node streams API. Works in browser and node",
   "scripts": {
     "test": "node test.js",
-    "start": "beefy test-client.js"
+    "start": "node init && beefy test-client.js"
   },
   "repository": {
     "type": "git",
